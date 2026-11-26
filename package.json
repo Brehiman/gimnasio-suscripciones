@@ -1,0 +1,11 @@
+{
+  "name": "gimnasio-suscripciones",
+  "version": "1.0.0",
+  "description": "Sistema académico de suscripciones para un gimnasio",
+  "main": "src/calculadora.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "author": "Alejandro Melchor y Juliana Lugo",
+  "license": "MIT"
+}
