@@ -1,6 +1,6 @@
 # Sistema de Suscripciones — Gimnasio
 
-**Integrantes:** Brehiman Alejandro · Juliana Lugo
+**Integrantes:** Brehiman Alejandro Melchor Pescador - Juliana Lugo Marín
 
 ---
 
