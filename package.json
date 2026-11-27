@@ -7,5 +7,8 @@
     "test": "jest"
   },
   "author": "Alejandro Melchor y Juliana Lugo",
-  "license": "MIT"
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^30.5.2"
+  }
 }
