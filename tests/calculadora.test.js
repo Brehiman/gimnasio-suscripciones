@@ -4,7 +4,7 @@ const {
   calcularSuscripcion,
   validarDatos,
   TASA_EQUIPO,
-} = require('./calculadora'); // OJO: Aquí va './calculadora', no '../src/calculadora'
+} = require('../src/calculadora'); // OJO: Aquí va './calculadora', no '../src/calculadora'
 
 describe('calcularSuscripcion - casos normales', () => {
   test('plan basico, 1 mes: sin descuentos', () => {

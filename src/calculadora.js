@@ -4,7 +4,7 @@ const PLANES = {
   premium: 110000,
 };
 
-const N = 12;
+const N = 13;
 const TASA_EQUIPO = (N % 5) + 5; 
 
 function validarDatos(plan, meses) {
